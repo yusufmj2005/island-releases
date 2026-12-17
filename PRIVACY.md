@@ -1,13 +1,13 @@
 # Island privacy policy
 
-_Last updated: 8 November 2026_
+_Last updated: 17 December 2026_
 
 Island is a Windows app sold by **Almost Intelligent** through Whop. This policy explains what
 Island does with your information. In short: almost everything stays on your PC.
 
 ## What stays on your PC
 
-Island keeps these only in `%APPDATA%\Island` on your computer, and never sends them anywhere:
+Island keeps these in `%APPDATA%\Island` (or `%LOCALAPPDATA%\IslandNative` for the separate preview installation) on your computer, and never sends them anywhere:
 
 - your settings, timers and recent apps list;
 - what's playing, your volume, battery level, and which apps use your microphone or camera;
@@ -32,6 +32,8 @@ one PC at a time. Like any web service, Cloudflare records basic request details
 time, IP address and approximate location) in logs that are kept for a few days for running and
 debugging the service.
 
+Island checks GitHub for updates and downloads installers from GitHub. These requests include the app version and normal network information such as your IP address. They do not include your licence key or media activity.
+
 Island sends nothing else: no analytics, no tracking, no ads, and nothing about what you play,
 open or do.
 
@@ -43,7 +45,7 @@ Whop username, email and membership status, and use it only to provide Island an
 
 ## Your choices
 
-- Uninstalling Island removes the app. To remove your local data too, delete `%APPDATA%\Island`.
+- Uninstalling Island removes the app. To remove your local data too, delete `%APPDATA%\Island` or the separate preview folder `%LOCALAPPDATA%\IslandNative`.
 - **Settings → Licence → Remove** clears your licence from the PC and the PC ID from your
   membership.
 - To ask about or delete information connected to your membership, message us through

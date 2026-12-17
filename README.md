@@ -1,15 +1,15 @@
-# Island for Windows: downloads
+# Island for Windows
 
-Installers for **Island**, the animated activity pill for the top of your Windows screen.
+[Download Island 1.0.0 for Windows x64](https://github.com/yusufmj2005/island-releases/releases/download/v1.0.0/Island-Setup.exe)
 
-Island needs a licence key. Get it on Whop: https://whop.com/almost-intelligent/island-c0/
+Island brings music, timers and activity alerts to the top of your screen. Version 1.0.0 runs natively on Windows. You need an active [Island licence from Whop](https://whop.com/almost-intelligent/island-c0/).
 
-1. Download **Island-Setup.exe** from the [latest release](https://github.com/yusufmj2005/island-releases/releases/latest).
-2. Run it. If Windows shows "Windows protected your PC", click **More info → Run anyway** (the installer isn't code-signed yet).
-3. When Island asks, paste the licence key from your Whop order and click **Activate**.
+## Updating
 
-To update, download the newest installer and run it over the old one. Your settings and licence are kept.
+- **Island 0.x** users can check for updates in Settings. Once the update downloads, restart Island to finish. For a manual update, use Island-Setup.exe. Your licence file stays in place and Island imports your settings, active timers and recent apps on first launch.
+- **Island Native preview** users should use the built-in updater or [Island-Native-Setup.exe](https://github.com/yusufmj2005/island-releases/releases/download/v1.0.0/Island-Native-Setup.exe) to keep the preview installation and its data.
+- **New users** should download Island-Setup.exe and enter their Whop licence key. Both installers are unsigned, so Windows may display a warning. Download only from this repository.
 
-This repository holds installers only; Island's source code is private.
+This repository holds public downloads. The source code is private.
 
-**Legal:** [Licence agreement](EULA.txt) · [Privacy policy](PRIVACY.md)
+[Licence agreement](EULA.txt) · [Privacy policy](PRIVACY.md)

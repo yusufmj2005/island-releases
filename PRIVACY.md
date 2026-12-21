@@ -1,6 +1,6 @@
 # Island privacy policy
 
-_Last updated: 17 December 2026_
+_Last updated: 22 December 2026_
 
 Island is a Windows app sold by **Almost Intelligent** through Whop. This policy explains what
 Island does with your information. In short: almost everything stays on your PC.
@@ -15,6 +15,10 @@ Island keeps these in `%APPDATA%\Island` (or `%LOCALAPPDATA%\IslandNative` for t
 - a diagnostics log (`island.log`), which you can choose to send us when asking for help.
 
 While music is playing, Island also reads the sound your PC is playing, live, to draw the moving bars on the island. It only measures how loud the bass, middle and treble are at each moment; the sound is never recorded, saved or sent anywhere.
+
+## Game Mode
+
+Island uses the foreground game's executable path to identify it and save any per-game preferences locally. It reads performance counters from Windows and, when available, NVIDIA FrameView. With LAN ping enabled, Island sends a small echo request to your default gateway while the overlay is active. Island does not send game names or performance readings to Almost Intelligent.
 
 ## What Island sends: the licence check
 
